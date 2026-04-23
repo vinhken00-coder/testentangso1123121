@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airbnb CRM Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- App Shell -->
+    <div class="app-container">
+        
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="material-symbols-outlined logo-icon">real_estate_agent</span>
+                    <div class="logo-text">
+                        <h1>HostHub</h1>
+                        <span>Management Suite</span>
+                    </div>
+                </div>
+                <button class="toggle-btn" id="sidebar-toggle" aria-label="Toggle Sidebar">
+                    <span class="material-symbols-outlined">menu_open</span>
+                </button>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul id="nav-list">
+                    <li>
+                        <a href="#dashboard" class="nav-item active" data-view="dashboard">
+                            <span class="material-symbols-outlined">dashboard</span>
+                            <span class="nav-label">Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#hosts" class="nav-item" data-view="hosts">
+                            <span class="material-symbols-outlined">groups</span>
+                            <span class="nav-label">Hosts</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#guests" class="nav-item" data-view="guests">
+                            <span class="material-symbols-outlined">person</span>
+                            <span class="nav-label">Guests</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#bookings" class="nav-item" data-view="bookings">
+                            <span class="material-symbols-outlined">event_note</span>
+                            <span class="nav-label">Bookings</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#analytics" class="nav-item" data-view="analytics">
+                            <span class="material-symbols-outlined">analytics</span>
+                            <span class="nav-label">Analytics</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button class="btn btn-primary btn-full create-btn">
+                    <span class="material-symbols-outlined">add_circle</span>
+                    <span class="nav-label">Create Booking</span>
+                </button>
+                <div class="footer-links">
+                    <a href="#settings" class="nav-item">
+                        <span class="material-symbols-outlined">settings</span>
+                        <span class="nav-label">Settings</span>
+                    </a>
+                    <a href="#support" class="nav-item">
+                        <span class="material-symbols-outlined">help</span>
+                        <span class="nav-label">Support</span>
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <div class="main-wrapper">
+            
+            <!-- Top Header -->
+            <header class="top-header">
+                <div class="header-left">
+                    <div class="search-bar">
+                        <span class="material-symbols-outlined search-icon">search</span>
+                        <input type="text" placeholder="Search hosts, bookings or guests...">
+                    </div>
+                </div>
+                
+                <div class="header-right">
+                    <div class="action-icons">
+                        <button class="icon-btn" aria-label="Notifications">
+                            <span class="material-symbols-outlined">notifications</span>
+                            <span class="badge">3</span>
+                        </button>
+                        <button class="icon-btn" aria-label="Messages">
+                            <span class="material-symbols-outlined">mail</span>
+                        </button>
+                        <button class="icon-btn" aria-label="Chat">
+                            <span class="material-symbols-outlined">chat_bubble</span>
+                        </button>
+                    </div>
+                    
+                    <button class="btn btn-primary add-property-btn">Add Property</button>
+                    
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=Admin+User&background=0D8ABC&color=fff&rounded=true" alt="Admin Avatar" class="avatar">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dynamic View Container -->
+            <main class="content-area" id="app-content">
+                <!-- Content will be injected here by app.js -->
+            </main>
+        </div>
+    </div>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
